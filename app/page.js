@@ -58,7 +58,7 @@ const experience = [
     company: "Leadrat CRM",
     role: "Software Developer",
     dates: "January 2023 – July 2024",
-    location: "On-site – Bangalore, Karnataka, India",
+    location: "On-site – Hyderabad, Telangana, India",
     bullets: [
       "Designed and implemented new modules and components in a CRM platform using React.js and TypeScript, enhancing functionality and user experience for enterprise clients.",
       "Improved existing features such as user management and the Project module, applying React best practices, custom hooks, and modular design to boost performance.",
