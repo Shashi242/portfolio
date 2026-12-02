@@ -58,7 +58,7 @@ const experience = [
     company: "Leadrat CRM",
     role: "Software Developer",
     dates: "January 2023 – July 2024",
-    location: "On-site – Hyderabad, Telangana, India",
+    location: "On-site – Bangalore, Karnataka, India",
     bullets: [
       "Designed and implemented new modules and components in a CRM platform using React.js and TypeScript, enhancing functionality and user experience for enterprise clients.",
       "Improved existing features such as user management and the Project module, applying React best practices, custom hooks, and modular design to boost performance.",
@@ -271,7 +271,7 @@ export default function Page() {
               </a>
             </motion.div>
             <div className="mt-10 flex flex-wrap gap-5 text-sm text-slate-400">
-              <span className="inline-flex items-center gap-2"><MapPin size={15} /> Bangalore, Karnataka</span>
+              <span className="inline-flex items-center gap-2"><MapPin size={15} /> Hyderabad, Telangana</span>
               <span className="inline-flex items-center gap-2"><Code2 size={15} /> React • TypeScript • Next.js • Node.js</span>
             </div>
           </div>
@@ -655,7 +655,7 @@ export default function Page() {
                   <span>
                     <span className="block text-[10px] uppercase tracking-[0.2em] text-slate-500">Location</span>
                     <span className="mt-1 block text-sm font-medium text-slate-200">
-                      Bangalore, Karnataka
+                      Hyderabad, Telangana
                     </span>
                   </span>
                 </div>
